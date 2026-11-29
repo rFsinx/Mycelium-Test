@@ -1,5 +1,5 @@
 # Mycelium-Test
-for back up + data restore (incomplete)
+for back up + data storage (incomplete)
 
 ## Time|Voltage|Current Chart
 
