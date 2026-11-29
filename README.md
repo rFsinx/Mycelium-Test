@@ -32,5 +32,5 @@ at V = 0, the current remains
 </p>
 
 - Environment: Java (Custom data parsing & visualization PDF)
-- Data Processing: Parsed raw time-series voltage-current (V-I) sweep data from fungal mycelium substrates. Failed to observe 2.0-second resistance cycles but isolated anomalous non-zero lingering current at 0V crossings.
-- Unresolved Inquiry: Hypothetical analysis alone could not confirm whether this anomaly was true memristive behavior, internal capacitive storage, or hardware noise.
+- Data Processing: processed the raw V-I data in Java. No 2.0-second resistance cycle, but current kept flowing at 0 V
+- Unresolved: I could not tell whether the current at 0 V came from charge stored inside the network (capacitive behavior), or inertia-like lag, or a delay in how the Arduino read voltage and current
